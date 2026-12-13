@@ -1,0 +1,41 @@
+Windows: 6090  Subjects: 15  Stress share: 29.8%
+Subject normalization: False
+
+=== LogReg (leave-one-subject-out) ===
+  chest            acc 0.867  macro F1 0.837  95% CI [0.745, 0.922]
+  wrist            acc 0.835  macro F1 0.807  95% CI [0.730, 0.883]
+  both             acc 0.838  macro F1 0.800  95% CI [0.703, 0.890]
+  ECG only         acc 0.831  macro F1 0.798  95% CI [0.714, 0.877]
+  BVP only         acc 0.830  macro F1 0.805  95% CI [0.720, 0.888]
+  chest EDA only   acc 0.790  macro F1 0.721  95% CI [0.622, 0.818]
+  wrist EDA only   acc 0.781  macro F1 0.733  95% CI [0.648, 0.814]
+  wrist vs chest: macro F1 diff -0.030, Wilcoxon p = 0.1401
+  both vs chest: macro F1 diff -0.037, Wilcoxon p = 0.2094
+  BVP only vs ECG only: macro F1 diff +0.007, Wilcoxon p = 0.7197
+  wrist EDA only vs chest EDA only: macro F1 diff +0.012, Wilcoxon p = 0.9780
+
+=== RandomForest (leave-one-subject-out) ===
+  chest            acc 0.876  macro F1 0.805  95% CI [0.712, 0.890]
+  wrist            acc 0.881  macro F1 0.842  95% CI [0.761, 0.904]
+  both             acc 0.912  macro F1 0.865  95% CI [0.772, 0.938]
+  ECG only         acc 0.831  macro F1 0.792  95% CI [0.719, 0.859]
+  BVP only         acc 0.817  macro F1 0.769  95% CI [0.690, 0.847]
+  chest EDA only   acc 0.752  macro F1 0.687  95% CI [0.611, 0.771]
+  wrist EDA only   acc 0.744  macro F1 0.671  95% CI [0.590, 0.751]
+  wrist vs chest: macro F1 diff +0.037, Wilcoxon p = 0.9341
+  both vs chest: macro F1 diff +0.060, Wilcoxon p = 0.1205
+  BVP only vs ECG only: macro F1 diff -0.024, Wilcoxon p = 0.7197
+  wrist EDA only vs chest EDA only: macro F1 diff -0.016, Wilcoxon p = 0.8469
+
+=== GradBoost (leave-one-subject-out) ===
+  chest            acc 0.897  macro F1 0.838  95% CI [0.736, 0.928]
+  wrist            acc 0.874  macro F1 0.841  95% CI [0.774, 0.899]
+  both             acc 0.883  macro F1 0.842  95% CI [0.759, 0.916]
+  ECG only         acc 0.832  macro F1 0.792  95% CI [0.721, 0.859]
+  BVP only         acc 0.819  macro F1 0.777  95% CI [0.702, 0.853]
+  chest EDA only   acc 0.749  macro F1 0.671  95% CI [0.585, 0.762]
+  wrist EDA only   acc 0.766  macro F1 0.714  95% CI [0.639, 0.782]
+  wrist vs chest: macro F1 diff +0.003, Wilcoxon p = 1.0000
+  both vs chest: macro F1 diff +0.004, Wilcoxon p = 0.8469
+  BVP only vs ECG only: macro F1 diff -0.016, Wilcoxon p = 0.9341
+  wrist EDA only vs chest EDA only: macro F1 diff +0.043, Wilcoxon p = 0.4887
